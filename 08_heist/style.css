@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+section{
+    background: blue;
+    color: white;
+    margin: 4px;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-areas:
+        "Heat   Heat    Heat    Usual"
+        "Insidee Rififi  Rififi  Bankjob"
+}
+
+#heat{
+    grid-area: Heat;
+}
+
+#usual{
+    grid-area: Usual;
+}
+
+#inside{
+    grid-area: Insidee;
+}
+
+#rififi{
+    grid-area: Rififi;
+}
+
+#bankjob{
+    grid-area: Bankjob;
+}

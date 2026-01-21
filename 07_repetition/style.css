@@ -1,0 +1,39 @@
+@charset "UTF-8";
+
+section{
+    background: darkred;
+    color: white;
+    margin: 4px;
+}
+
+body{
+    margin: 0;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:
+        "A  B   B"
+        "A  .   C"
+        "D  D   D"
+        ".  E   ."
+}
+
+#a{
+    grid-area: A;
+}
+
+#b{
+    grid-area: B;
+}
+
+#c{
+    grid-area: C;
+}
+
+#d{
+    grid-area: D;
+}
+
+#e{
+    grid-area: E;
+}

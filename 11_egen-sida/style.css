@@ -1,0 +1,36 @@
+@charset "UTF-8";
+
+body{
+    height: 100vh;
+    margin: 10px;
+}
+
+header{
+    text-align: center;
+    font-family: verdana;
+}
+
+main{
+    display: flex;
+}
+
+article{
+    flex: 3;
+}
+
+section{
+    padding: 5px;
+    margin: 0;
+}
+
+section p{
+    margin: 4px;
+}
+
+section h4{
+    margin: 0;
+}
+
+aside{
+    flex: 2;
+}

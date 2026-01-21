@@ -1,0 +1,42 @@
+@charset "UTF-8";
+
+body{
+    background: lightgreen;
+}
+
+header{
+    background-color: #eee;
+}
+
+main{
+    margin: 0 20px;
+    background: white;
+}
+
+main > p{
+    margin: 0;
+    padding: 20px;
+}
+
+img{
+    width: 40%;
+}
+
+section{
+    padding: 20px;
+}
+
+footer{
+    text-align: center;
+    padding: 20px;
+}
+
+@media (min-width: 600px){
+    div{
+        display: flex;
+    }
+
+    div section{
+        flex: 1;
+    }
+}

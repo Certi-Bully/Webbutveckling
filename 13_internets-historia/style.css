@@ -1,0 +1,75 @@
+@charset "UTF-8";
+
+/* body{
+    margin: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-areas: 
+    "1994   afton   ."
+    "2000   flash   ."
+    "2003   pirater   .";
+    background-color: #555;
+    color: #eee;
+} */
+
+body{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#aftonblad{
+    grid-area: 1994;
+    margin-left: 4%;
+    padding: 2px;
+    margin-bottom: 2%;
+    border: 4px solid turquoise;
+    border-radius: 5%;
+}
+
+#tidig{
+    margin: 0;
+}
+
+#afton{
+    grid-area: afton;
+    width: 50%;
+    height: 75%;
+}
+
+#flashback{
+    grid-area: 2000;
+    margin-left: 4%;
+    padding: 2px;
+    margin-bottom: 2%;
+    border: 4px solid turquoise;
+    border-radius: 5%;
+}
+
+#senare{
+    margin: 0;
+}
+
+#flash{
+    grid-area: flash;
+    width: 50%;
+    height: 75%;
+}
+
+#pirat{
+    grid-area: 2003;
+    margin-left: 4%;
+    padding: 2px;
+    border: 4px solid turquoise;
+    border-radius: 5%;
+}
+
+#senast{
+    margin: 0;
+}
+
+#pirater{
+    grid-area: pirater;
+    width: 50%;
+    height: 75%;
+}

@@ -1,0 +1,86 @@
+@charset "UTF-8";
+
+body{
+    margin: 0;
+    height: 100vh;
+    color: red;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    display: grid;
+    grid-template-areas: 
+    "ek bok gräs1 gran"
+    "tall gräs2 gräs3 pil"
+    "redwood björk rönn asp";
+}
+
+#ek{
+    background-size: cover;
+    background-image: url(img/ek.jpg);
+    grid-area: ek;
+}
+
+#bok{
+    background-size: cover;
+    background-image: url(img/bok.jpg);
+    grid-area: bok;
+}
+
+#gran{
+    background-size: cover;
+    background-image: url(img/gran.jpg);
+    grid-area: gran;
+}
+
+#tall{
+    background-size: cover;
+    background-image: url(img/tall.jpg);
+    grid-area: tall;
+}
+
+#pil{
+    background-size: cover;
+    background-image: url(img/pil.jpg);
+    grid-area: pil;
+}
+
+#redwood{
+    background-size: cover;
+    background-image: url(img/redwood.jpg);
+    grid-area: redwood;
+}
+
+#björk{
+    background-size: cover;
+    background-image: url(img/björk.jpg);
+    grid-area: björk;
+}
+
+#rönn{
+    background-size: cover;
+    background-image: url(img/rönn.jpg);
+    grid-area: rönn;
+}
+
+#asp{
+    background-size: cover;
+    background-image: url(img/asp.jpg);
+    grid-area: asp;
+}
+
+#gräs1{
+    background-size: cover;
+    background-image: url(img/gräs.jpg);
+    grid-area: gräs1;
+}
+
+#gräs2{
+    background-size: cover;
+    background-image: url(img/gräs.jpg);
+    grid-area: gräs2;
+}
+
+#gräs3{
+    background-size: cover;
+    background-image: url(img/gräs.jpg);
+    grid-area: gräs3;
+}

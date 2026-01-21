@@ -1,0 +1,86 @@
+@charset "UTF-8";
+
+body{
+    margin: 0;
+    padding-left: 250px;
+    padding-right: 250px;
+    height: 100vh;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+    display: grid;
+    grid-template-areas: 
+        "A  B   C"
+        "D  .   E"
+        "F  G   H"
+        "I  txt   txt"
+        "J  txt   txt";
+}
+
+#a{
+    background-image: url(img/a.jpg);
+    grid-area: A;
+    background-size: cover;
+    border-radius: 40px 0 0 0;
+}
+
+#b{
+    background-image: url(img/b.webp);
+    grid-area: B;
+    background-size: cover;
+}
+
+#c{
+    background-image: url(img/c.jpg);
+    grid-area: C;
+    background-size: cover;
+    border-radius: 0 40px 0 0;
+}
+
+#d{
+    background-image: url(img/d.jpg);
+    grid-area: D;
+    background-size: cover;
+}
+
+#e{
+    background-image: url(img/e.jpg);
+    grid-area: E;
+    background-size: cover;
+}
+
+#f{
+    background-image: url(img/f.jpg);
+    grid-area: F;
+    background-size: cover;
+}
+
+#g{
+    background-image: url(img/g.webp);
+    grid-area: G;
+    background-size: cover;
+}
+
+#h{
+    background-image: url(img/h.jpg);
+    grid-area: H;
+    background-size: cover;
+    border-radius: 0 0 40px 0;
+}
+#i{
+    background-image: url(img/i.jpg);
+    grid-area: I;
+    background-size: cover;
+}
+
+#j{
+    background-image: url(img/j.jpg);
+    grid-area: J;
+    background-size: cover;
+}
+
+#text{
+    font-style: italic;
+    font-size: 40px;
+    grid-area: txt;
+    padding: 40px;
+}
